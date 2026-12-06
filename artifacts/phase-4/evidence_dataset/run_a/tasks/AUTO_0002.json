@@ -1,0 +1,344 @@
+{
+  "task_id": "AUTO_0002",
+  "image": "generated_images/AUTO_0002.png",
+  "scene_type": "engine_bay",
+  "defect_present": true,
+  "defect_category": "visible_damage",
+  "defect_type": "cracked_belt",
+  "component": "drive belt",
+  "bounding_box": {
+    "x": 551,
+    "y": 177,
+    "width": 115,
+    "height": 185
+  },
+  "question": "Inspect the engine bay carefully. Does this image show any visible defect or abnormality?",
+  "question_category": "defect_presence",
+  "difficulty": "medium",
+  "random_seed": 4908,
+  "ground_truth": {
+    "answer": "yes",
+    "accepted_aliases": [
+      "yes",
+      "abnormal",
+      "defect present",
+      "cracked belt"
+    ],
+    "defect_present": true,
+    "defect_category": "visible_damage",
+    "defect_type": "cracked_belt",
+    "component": "drive belt",
+    "location": "upper_right",
+    "bounding_box": {
+      "x": 551,
+      "y": 177,
+      "width": 115,
+      "height": 185
+    },
+    "visual_evidence": "Jagged pale-gray fracture lines and notched edges visible across the dark rubber belt."
+  },
+  "scene_metadata": {
+    "scene_id": "AUTO_0002",
+    "random_seed": 4908,
+    "width": 800,
+    "height": 600,
+    "background_style": "workshop_bay",
+    "lighting_mode": "overhead_cool",
+    "lighting_brightness": 0.987,
+    "camera_offset_x": -7,
+    "camera_offset_y": 12,
+    "scale_factor": 1.001,
+    "components": [
+      {
+        "component_id": "engine_block_1",
+        "component_type": "engine_block",
+        "label": "engine block",
+        "bbox": {
+          "x": 253,
+          "y": 152,
+          "width": 280,
+          "height": 230
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            148,
+            152,
+            160
+          ],
+          "cylinders": 4,
+          "layout": "transverse_front"
+        }
+      },
+      {
+        "component_id": "battery_1",
+        "component_type": "battery",
+        "label": "battery",
+        "bbox": {
+          "x": 48,
+          "y": 172,
+          "width": 145,
+          "height": 155
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "casing_color": [
+            32,
+            36,
+            42
+          ],
+          "brand_stripe": "red"
+        }
+      },
+      {
+        "component_id": "battery_terminal_pos",
+        "component_type": "battery_terminal",
+        "label": "positive battery terminal",
+        "bbox": {
+          "x": 68,
+          "y": 190,
+          "width": 28,
+          "height": 28
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "positive",
+          "ring_color": [
+            190,
+            55,
+            55
+          ]
+        }
+      },
+      {
+        "component_id": "battery_terminal_neg",
+        "component_type": "battery_terminal",
+        "label": "negative battery terminal",
+        "bbox": {
+          "x": 145,
+          "y": 190,
+          "width": 28,
+          "height": 28
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "negative",
+          "ring_color": [
+            90,
+            98,
+            110
+          ]
+        }
+      },
+      {
+        "component_id": "belt_1",
+        "component_type": "belt",
+        "label": "drive belt",
+        "bbox": {
+          "x": 551,
+          "y": 177,
+          "width": 115,
+          "height": 185
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            38,
+            40,
+            45
+          ],
+          "ribs": 4,
+          "cracked": true,
+          "difficulty": "medium"
+        }
+      },
+      {
+        "component_id": "cap_1",
+        "component_type": "cap",
+        "label": "filler cap",
+        "bbox": {
+          "x": 340,
+          "y": 191,
+          "width": 42,
+          "height": 42
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            185,
+            60,
+            50
+          ]
+        }
+      },
+      {
+        "component_id": "bolt_1",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 265,
+          "y": 164,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 10
+        }
+      },
+      {
+        "component_id": "bolt_2",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 501,
+          "y": 164,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 25
+        }
+      },
+      {
+        "component_id": "bolt_3",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 265,
+          "y": 350,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 28
+        }
+      },
+      {
+        "component_id": "bolt_4",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 501,
+          "y": 350,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 0
+        }
+      },
+      {
+        "component_id": "hose_1",
+        "component_type": "hose",
+        "label": "coolant hose",
+        "bbox": {
+          "x": 223,
+          "y": 415,
+          "width": 210,
+          "height": 46
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            45,
+            48,
+            54
+          ],
+          "curve_dir": -1
+        }
+      },
+      {
+        "component_id": "clamp_1",
+        "component_type": "clamp",
+        "label": "hose clamp",
+        "bbox": {
+          "x": 263,
+          "y": 412,
+          "width": 24,
+          "height": 52
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            195,
+            202,
+            212
+          ]
+        }
+      },
+      {
+        "component_id": "connector_1",
+        "component_type": "connector",
+        "label": "electrical connector",
+        "bbox": {
+          "x": 513,
+          "y": 410,
+          "width": 48,
+          "height": 34
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "housing_color": [
+            55,
+            115,
+            195
+          ],
+          "pins": 4
+        }
+      }
+    ]
+  },
+  "defect_metadata": {
+    "defect_id": "DEF_AUTO_0002_cracked_belt",
+    "defect_category": "visible_damage",
+    "defect_type": "cracked_belt",
+    "component_id": "belt_1",
+    "component_type": "belt",
+    "original_coordinates": {
+      "x": 551,
+      "y": 177,
+      "width": 115,
+      "height": 185
+    },
+    "modified_coordinates": {
+      "x": 551,
+      "y": 177,
+      "width": 115,
+      "height": 185
+    },
+    "bounding_box": {
+      "x": 551,
+      "y": 177,
+      "width": 115,
+      "height": 185
+    },
+    "severity": "medium",
+    "description": "The drive belt exhibits visible surface cracks and fraying along its outer rib.",
+    "visual_evidence": "Jagged pale-gray fracture lines and notched edges visible across the dark rubber belt.",
+    "image_filename": "generated_images/AUTO_0002.png",
+    "random_seed": 4908
+  },
+  "validation_status": "passed",
+  "validation_errors": [],
+  "pair_id": null,
+  "counterfactual_role": null,
+  "normal_task_id": null,
+  "faulty_task_id": null
+}

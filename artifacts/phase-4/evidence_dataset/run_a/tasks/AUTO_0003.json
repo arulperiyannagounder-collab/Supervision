@@ -1,0 +1,339 @@
+{
+  "task_id": "AUTO_0003",
+  "image": "generated_images/AUTO_0003.png",
+  "scene_type": "engine_bay",
+  "defect_present": true,
+  "defect_category": "missing_component",
+  "defect_type": "missing_bolt",
+  "component": "mounting bolt",
+  "bounding_box": {
+    "x": 247,
+    "y": 129,
+    "width": 19,
+    "height": 19
+  },
+  "question": "Is the battery terminal visually normal or corroded?",
+  "question_category": "normal_vs_abnormal",
+  "difficulty": "medium",
+  "random_seed": 4483,
+  "ground_truth": {
+    "answer": "abnormal",
+    "accepted_aliases": [
+      "abnormal",
+      "missing bolt",
+      "damaged",
+      "defective"
+    ],
+    "defect_present": true,
+    "defect_category": "missing_component",
+    "defect_type": "missing_bolt",
+    "component": "mounting bolt",
+    "location": "upper_left",
+    "bounding_box": {
+      "x": 247,
+      "y": 129,
+      "width": 19,
+      "height": 19
+    },
+    "visual_evidence": "Empty dark circular mounting hole where a hexagonal flange bolt should be seated."
+  },
+  "scene_metadata": {
+    "scene_id": "AUTO_0003",
+    "random_seed": 4483,
+    "width": 800,
+    "height": 600,
+    "background_style": "dark_garage",
+    "lighting_mode": "ambient_dim",
+    "lighting_brightness": 0.859,
+    "camera_offset_x": -5,
+    "camera_offset_y": 7,
+    "scale_factor": 0.985,
+    "components": [
+      {
+        "component_id": "engine_block_1",
+        "component_type": "engine_block",
+        "label": "engine block",
+        "bbox": {
+          "x": 235,
+          "y": 117,
+          "width": 256,
+          "height": 265
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            118,
+            125,
+            136
+          ],
+          "cylinders": 4,
+          "layout": "longitudinal_center"
+        }
+      },
+      {
+        "component_id": "battery_1",
+        "component_type": "battery",
+        "label": "battery",
+        "bbox": {
+          "x": 55,
+          "y": 337,
+          "width": 142,
+          "height": 137
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "casing_color": [
+            40,
+            44,
+            52
+          ],
+          "brand_stripe": "amber"
+        }
+      },
+      {
+        "component_id": "battery_terminal_pos",
+        "component_type": "battery_terminal",
+        "label": "positive battery terminal",
+        "bbox": {
+          "x": 75,
+          "y": 355,
+          "width": 27,
+          "height": 27
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "positive",
+          "ring_color": [
+            190,
+            55,
+            55
+          ]
+        }
+      },
+      {
+        "component_id": "battery_terminal_neg",
+        "component_type": "battery_terminal",
+        "label": "negative battery terminal",
+        "bbox": {
+          "x": 150,
+          "y": 355,
+          "width": 27,
+          "height": 27
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "negative",
+          "ring_color": [
+            90,
+            98,
+            110
+          ]
+        }
+      },
+      {
+        "component_id": "belt_1",
+        "component_type": "belt",
+        "label": "drive belt",
+        "bbox": {
+          "x": 535,
+          "y": 162,
+          "width": 123,
+          "height": 187
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            38,
+            40,
+            45
+          ],
+          "ribs": 4
+        }
+      },
+      {
+        "component_id": "cap_1",
+        "component_type": "cap",
+        "label": "filler cap",
+        "bbox": {
+          "x": 412,
+          "y": 152,
+          "width": 41,
+          "height": 41
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            210,
+            165,
+            45
+          ]
+        }
+      },
+      {
+        "component_id": "bolt_1",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 247,
+          "y": 129,
+          "width": 19,
+          "height": 19
+        },
+        "normal_state": "intact",
+        "present": false,
+        "attributes": {
+          "rotation_deg": 50,
+          "show_empty_hole": true,
+          "difficulty": "medium"
+        }
+      },
+      {
+        "component_id": "bolt_2",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 460,
+          "y": 129,
+          "width": 19,
+          "height": 19
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 22
+        }
+      },
+      {
+        "component_id": "bolt_3",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 247,
+          "y": 351,
+          "width": 19,
+          "height": 19
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 40
+        }
+      },
+      {
+        "component_id": "bolt_4",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 460,
+          "y": 351,
+          "width": 19,
+          "height": 19
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 12
+        }
+      },
+      {
+        "component_id": "hose_1",
+        "component_type": "hose",
+        "label": "coolant hose",
+        "bbox": {
+          "x": 205,
+          "y": 408,
+          "width": 206,
+          "height": 45
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            45,
+            48,
+            54
+          ],
+          "curve_dir": -1
+        }
+      },
+      {
+        "component_id": "clamp_1",
+        "component_type": "clamp",
+        "label": "hose clamp",
+        "bbox": {
+          "x": 241,
+          "y": 405,
+          "width": 23,
+          "height": 51
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            195,
+            202,
+            212
+          ]
+        }
+      },
+      {
+        "component_id": "connector_1",
+        "component_type": "connector",
+        "label": "electrical connector",
+        "bbox": {
+          "x": 471,
+          "y": 410,
+          "width": 47,
+          "height": 33
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "housing_color": [
+            65,
+            70,
+            80
+          ],
+          "pins": 4
+        }
+      }
+    ]
+  },
+  "defect_metadata": {
+    "defect_id": "DEF_AUTO_0003_missing_bolt",
+    "defect_category": "missing_component",
+    "defect_type": "missing_bolt",
+    "component_id": "bolt_1",
+    "component_type": "bolt",
+    "original_coordinates": {
+      "x": 247,
+      "y": 129,
+      "width": 19,
+      "height": 19
+    },
+    "modified_coordinates": null,
+    "bounding_box": {
+      "x": 247,
+      "y": 129,
+      "width": 19,
+      "height": 19
+    },
+    "severity": "medium",
+    "description": "A mounting bolt is missing from the engine block flange, leaving an empty threaded hole.",
+    "visual_evidence": "Empty dark circular mounting hole where a hexagonal flange bolt should be seated.",
+    "image_filename": "generated_images/AUTO_0003.png",
+    "random_seed": 4483
+  },
+  "validation_status": "passed",
+  "validation_errors": [],
+  "pair_id": null,
+  "counterfactual_role": null,
+  "normal_task_id": null,
+  "faulty_task_id": null
+}

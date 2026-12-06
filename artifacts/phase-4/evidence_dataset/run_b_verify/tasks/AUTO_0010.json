@@ -1,0 +1,343 @@
+{
+  "task_id": "AUTO_0010",
+  "image": "generated_images/AUTO_0010.png",
+  "scene_type": "engine_bay",
+  "defect_present": true,
+  "defect_category": "abnormal_appearance",
+  "defect_type": "corroded_terminal",
+  "component": "battery terminal",
+  "bounding_box": {
+    "x": 164,
+    "y": 353,
+    "width": 45,
+    "height": 45
+  },
+  "question": "What visible defect can you identify in this engine bay image?",
+  "question_category": "defect_identification",
+  "difficulty": "medium",
+  "random_seed": 4739,
+  "ground_truth": {
+    "answer": "corroded terminal",
+    "accepted_aliases": [
+      "corroded terminal",
+      "corroded_terminal",
+      "abnormal appearance"
+    ],
+    "defect_present": true,
+    "defect_category": "abnormal_appearance",
+    "defect_type": "corroded_terminal",
+    "component": "battery terminal",
+    "location": "lower_left",
+    "bounding_box": {
+      "x": 164,
+      "y": 353,
+      "width": 45,
+      "height": 45
+    },
+    "visual_evidence": "Granular cyan-white and rust-tinted buildup encrusting the battery terminal post."
+  },
+  "scene_metadata": {
+    "scene_id": "AUTO_0010",
+    "random_seed": 4739,
+    "width": 800,
+    "height": 600,
+    "background_style": "workshop_bay",
+    "lighting_mode": "inspection_spot",
+    "lighting_brightness": 1.047,
+    "camera_offset_x": 11,
+    "camera_offset_y": 13,
+    "scale_factor": 1.039,
+    "components": [
+      {
+        "component_id": "engine_block_1",
+        "component_type": "engine_block",
+        "label": "engine block",
+        "bbox": {
+          "x": 251,
+          "y": 123,
+          "width": 270,
+          "height": 280
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            148,
+            152,
+            160
+          ],
+          "cylinders": 6,
+          "layout": "longitudinal_center"
+        }
+      },
+      {
+        "component_id": "battery_1",
+        "component_type": "battery",
+        "label": "battery",
+        "bbox": {
+          "x": 71,
+          "y": 343,
+          "width": 150,
+          "height": 145
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "casing_color": [
+            32,
+            36,
+            42
+          ],
+          "brand_stripe": "amber"
+        }
+      },
+      {
+        "component_id": "battery_terminal_pos",
+        "component_type": "battery_terminal",
+        "label": "positive battery terminal",
+        "bbox": {
+          "x": 91,
+          "y": 361,
+          "width": 29,
+          "height": 29
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "positive",
+          "ring_color": [
+            190,
+            55,
+            55
+          ]
+        }
+      },
+      {
+        "component_id": "battery_terminal_neg",
+        "component_type": "battery_terminal",
+        "label": "negative battery terminal",
+        "bbox": {
+          "x": 172,
+          "y": 361,
+          "width": 29,
+          "height": 29
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "negative",
+          "ring_color": [
+            90,
+            98,
+            110
+          ],
+          "corroded": true,
+          "difficulty": "medium"
+        }
+      },
+      {
+        "component_id": "belt_1",
+        "component_type": "belt",
+        "label": "drive belt",
+        "bbox": {
+          "x": 551,
+          "y": 168,
+          "width": 129,
+          "height": 197
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            38,
+            40,
+            45
+          ],
+          "ribs": 4
+        }
+      },
+      {
+        "component_id": "cap_1",
+        "component_type": "cap",
+        "label": "filler cap",
+        "bbox": {
+          "x": 303,
+          "y": 170,
+          "width": 43,
+          "height": 43
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            210,
+            165,
+            45
+          ]
+        }
+      },
+      {
+        "component_id": "bolt_1",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 263,
+          "y": 135,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 16
+        }
+      },
+      {
+        "component_id": "bolt_2",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 489,
+          "y": 135,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 47
+        }
+      },
+      {
+        "component_id": "bolt_3",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 263,
+          "y": 371,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 10
+        }
+      },
+      {
+        "component_id": "bolt_4",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 489,
+          "y": 371,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 57
+        }
+      },
+      {
+        "component_id": "hose_1",
+        "component_type": "hose",
+        "label": "coolant hose",
+        "bbox": {
+          "x": 221,
+          "y": 424,
+          "width": 218,
+          "height": 47
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            45,
+            48,
+            54
+          ],
+          "curve_dir": 1
+        }
+      },
+      {
+        "component_id": "clamp_1",
+        "component_type": "clamp",
+        "label": "hose clamp",
+        "bbox": {
+          "x": 273,
+          "y": 421,
+          "width": 24,
+          "height": 53
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            195,
+            202,
+            212
+          ]
+        }
+      },
+      {
+        "component_id": "connector_1",
+        "component_type": "connector",
+        "label": "electrical connector",
+        "bbox": {
+          "x": 501,
+          "y": 431,
+          "width": 49,
+          "height": 35
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "housing_color": [
+            55,
+            115,
+            195
+          ],
+          "pins": 4
+        }
+      }
+    ]
+  },
+  "defect_metadata": {
+    "defect_id": "DEF_AUTO_0010_corroded_terminal",
+    "defect_category": "abnormal_appearance",
+    "defect_type": "corroded_terminal",
+    "component_id": "battery_terminal_neg",
+    "component_type": "battery_terminal",
+    "original_coordinates": {
+      "x": 172,
+      "y": 361,
+      "width": 29,
+      "height": 29
+    },
+    "modified_coordinates": {
+      "x": 164,
+      "y": 353,
+      "width": 45,
+      "height": 45
+    },
+    "bounding_box": {
+      "x": 164,
+      "y": 353,
+      "width": 45,
+      "height": 45
+    },
+    "severity": "medium",
+    "description": "The battery terminal shows crusty greenish-white corrosion deposits.",
+    "visual_evidence": "Granular cyan-white and rust-tinted buildup encrusting the battery terminal post.",
+    "image_filename": "generated_images/AUTO_0010.png",
+    "random_seed": 4739
+  },
+  "validation_status": "passed",
+  "validation_errors": [],
+  "pair_id": null,
+  "counterfactual_role": null,
+  "normal_task_id": null,
+  "faulty_task_id": null
+}

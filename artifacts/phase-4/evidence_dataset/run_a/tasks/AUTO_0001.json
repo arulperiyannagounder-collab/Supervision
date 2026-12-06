@@ -1,0 +1,338 @@
+{
+  "task_id": "AUTO_0001",
+  "image": "generated_images/AUTO_0001.png",
+  "scene_type": "engine_bay",
+  "defect_present": true,
+  "defect_category": "missing_component",
+  "defect_type": "missing_clamp",
+  "component": "hose clamp",
+  "bounding_box": {
+    "x": 262,
+    "y": 400,
+    "width": 22,
+    "height": 49
+  },
+  "question": "What visible defect can you identify in this engine bay image?",
+  "question_category": "defect_identification",
+  "difficulty": "easy",
+  "random_seed": 5143,
+  "ground_truth": {
+    "answer": "missing clamp",
+    "accepted_aliases": [
+      "missing clamp",
+      "missing_clamp",
+      "missing component"
+    ],
+    "defect_present": true,
+    "defect_category": "missing_component",
+    "defect_type": "missing_clamp",
+    "component": "hose clamp",
+    "location": "lower_left",
+    "bounding_box": {
+      "x": 262,
+      "y": 400,
+      "width": 22,
+      "height": 49
+    },
+    "visual_evidence": "Unclamped rubber hose segment showing a faint compression ring without the metal band clamp."
+  },
+  "scene_metadata": {
+    "scene_id": "AUTO_0001",
+    "random_seed": 5143,
+    "width": 800,
+    "height": 600,
+    "background_style": "metallic_frame",
+    "lighting_mode": "inspection_spot",
+    "lighting_brightness": 1.067,
+    "camera_offset_x": 16,
+    "camera_offset_y": 10,
+    "scale_factor": 0.952,
+    "components": [
+      {
+        "component_id": "engine_block_1",
+        "component_type": "engine_block",
+        "label": "engine block",
+        "bbox": {
+          "x": 256,
+          "y": 120,
+          "width": 247,
+          "height": 257
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            135,
+            142,
+            152
+          ],
+          "cylinders": 6,
+          "layout": "longitudinal_center"
+        }
+      },
+      {
+        "component_id": "battery_1",
+        "component_type": "battery",
+        "label": "battery",
+        "bbox": {
+          "x": 76,
+          "y": 340,
+          "width": 138,
+          "height": 133
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "casing_color": [
+            32,
+            36,
+            42
+          ],
+          "brand_stripe": "red"
+        }
+      },
+      {
+        "component_id": "battery_terminal_pos",
+        "component_type": "battery_terminal",
+        "label": "positive battery terminal",
+        "bbox": {
+          "x": 96,
+          "y": 358,
+          "width": 26,
+          "height": 26
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "positive",
+          "ring_color": [
+            190,
+            55,
+            55
+          ]
+        }
+      },
+      {
+        "component_id": "battery_terminal_neg",
+        "component_type": "battery_terminal",
+        "label": "negative battery terminal",
+        "bbox": {
+          "x": 168,
+          "y": 358,
+          "width": 26,
+          "height": 26
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "negative",
+          "ring_color": [
+            90,
+            98,
+            110
+          ]
+        }
+      },
+      {
+        "component_id": "belt_1",
+        "component_type": "belt",
+        "label": "drive belt",
+        "bbox": {
+          "x": 556,
+          "y": 165,
+          "width": 119,
+          "height": 180
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            38,
+            40,
+            45
+          ],
+          "ribs": 4
+        }
+      },
+      {
+        "component_id": "cap_1",
+        "component_type": "cap",
+        "label": "filler cap",
+        "bbox": {
+          "x": 282,
+          "y": 143,
+          "width": 39,
+          "height": 39
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            50,
+            54,
+            62
+          ]
+        }
+      },
+      {
+        "component_id": "bolt_1",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 268,
+          "y": 132,
+          "width": 19,
+          "height": 19
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 6
+        }
+      },
+      {
+        "component_id": "bolt_2",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 472,
+          "y": 132,
+          "width": 19,
+          "height": 19
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 27
+        }
+      },
+      {
+        "component_id": "bolt_3",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 268,
+          "y": 346,
+          "width": 19,
+          "height": 19
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 12
+        }
+      },
+      {
+        "component_id": "bolt_4",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 472,
+          "y": 346,
+          "width": 19,
+          "height": 19
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 30
+        }
+      },
+      {
+        "component_id": "hose_1",
+        "component_type": "hose",
+        "label": "coolant hose",
+        "bbox": {
+          "x": 226,
+          "y": 403,
+          "width": 199,
+          "height": 43
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            45,
+            48,
+            54
+          ],
+          "curve_dir": 1
+        }
+      },
+      {
+        "component_id": "clamp_1",
+        "component_type": "clamp",
+        "label": "hose clamp",
+        "bbox": {
+          "x": 262,
+          "y": 400,
+          "width": 22,
+          "height": 49
+        },
+        "normal_state": "intact",
+        "present": false,
+        "attributes": {
+          "color": [
+            195,
+            202,
+            212
+          ],
+          "show_bare_hose": true,
+          "difficulty": "easy"
+        }
+      },
+      {
+        "component_id": "connector_1",
+        "component_type": "connector",
+        "label": "electrical connector",
+        "bbox": {
+          "x": 483,
+          "y": 405,
+          "width": 45,
+          "height": 32
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "housing_color": [
+            55,
+            115,
+            195
+          ],
+          "pins": 4
+        }
+      }
+    ]
+  },
+  "defect_metadata": {
+    "defect_id": "DEF_AUTO_0001_missing_clamp",
+    "defect_category": "missing_component",
+    "defect_type": "missing_clamp",
+    "component_id": "clamp_1",
+    "component_type": "clamp",
+    "original_coordinates": {
+      "x": 262,
+      "y": 400,
+      "width": 22,
+      "height": 49
+    },
+    "modified_coordinates": null,
+    "bounding_box": {
+      "x": 262,
+      "y": 400,
+      "width": 22,
+      "height": 49
+    },
+    "severity": "high",
+    "description": "The metallic hose clamp is missing from the coolant hose section.",
+    "visual_evidence": "Unclamped rubber hose segment showing a faint compression ring without the metal band clamp.",
+    "image_filename": "generated_images/AUTO_0001.png",
+    "random_seed": 5143
+  },
+  "validation_status": "passed",
+  "validation_errors": [],
+  "pair_id": null,
+  "counterfactual_role": null,
+  "normal_task_id": null,
+  "faulty_task_id": null
+}

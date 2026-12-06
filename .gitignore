@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.local
+
+# Generated runtime data (keep directory structure)
+data/generated_images/*.png
+data/tasks/*.json
+data/results/*.json
+data/results/*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

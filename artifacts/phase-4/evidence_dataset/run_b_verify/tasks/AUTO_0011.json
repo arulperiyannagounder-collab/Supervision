@@ -1,0 +1,343 @@
+{
+  "task_id": "AUTO_0011",
+  "image": "generated_images/AUTO_0011.png",
+  "scene_type": "engine_bay",
+  "defect_present": true,
+  "defect_category": "visible_damage",
+  "defect_type": "damaged_hose",
+  "component": "coolant hose",
+  "bounding_box": {
+    "x": 221,
+    "y": 408,
+    "width": 213,
+    "height": 46
+  },
+  "question": "What visible defect can you identify in this engine bay image?",
+  "question_category": "defect_identification",
+  "difficulty": "medium",
+  "random_seed": 5118,
+  "ground_truth": {
+    "answer": "damaged hose",
+    "accepted_aliases": [
+      "damaged hose",
+      "damaged_hose",
+      "visible damage"
+    ],
+    "defect_present": true,
+    "defect_category": "visible_damage",
+    "defect_type": "damaged_hose",
+    "component": "coolant hose",
+    "location": "lower_left",
+    "bounding_box": {
+      "x": 221,
+      "y": 408,
+      "width": 213,
+      "height": 46
+    },
+    "visual_evidence": "Irregular split and frayed pale-gray gash along the curved hose wall."
+  },
+  "scene_metadata": {
+    "scene_id": "AUTO_0011",
+    "random_seed": 5118,
+    "width": 800,
+    "height": 600,
+    "background_style": "metallic_frame",
+    "lighting_mode": "inspection_spot",
+    "lighting_brightness": 1.07,
+    "camera_offset_x": 11,
+    "camera_offset_y": -10,
+    "scale_factor": 1.019,
+    "components": [
+      {
+        "component_id": "engine_block_1",
+        "component_type": "engine_block",
+        "label": "engine block",
+        "bbox": {
+          "x": 251,
+          "y": 100,
+          "width": 264,
+          "height": 275
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            148,
+            152,
+            160
+          ],
+          "cylinders": 4,
+          "layout": "longitudinal_center"
+        }
+      },
+      {
+        "component_id": "battery_1",
+        "component_type": "battery",
+        "label": "battery",
+        "bbox": {
+          "x": 71,
+          "y": 320,
+          "width": 147,
+          "height": 142
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "casing_color": [
+            32,
+            36,
+            42
+          ],
+          "brand_stripe": "amber"
+        }
+      },
+      {
+        "component_id": "battery_terminal_pos",
+        "component_type": "battery_terminal",
+        "label": "positive battery terminal",
+        "bbox": {
+          "x": 91,
+          "y": 338,
+          "width": 28,
+          "height": 28
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "positive",
+          "ring_color": [
+            190,
+            55,
+            55
+          ]
+        }
+      },
+      {
+        "component_id": "battery_terminal_neg",
+        "component_type": "battery_terminal",
+        "label": "negative battery terminal",
+        "bbox": {
+          "x": 170,
+          "y": 338,
+          "width": 28,
+          "height": 28
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "negative",
+          "ring_color": [
+            90,
+            98,
+            110
+          ]
+        }
+      },
+      {
+        "component_id": "belt_1",
+        "component_type": "belt",
+        "label": "drive belt",
+        "bbox": {
+          "x": 551,
+          "y": 145,
+          "width": 127,
+          "height": 193
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            38,
+            40,
+            45
+          ],
+          "ribs": 4
+        }
+      },
+      {
+        "component_id": "cap_1",
+        "component_type": "cap",
+        "label": "filler cap",
+        "bbox": {
+          "x": 291,
+          "y": 146,
+          "width": 42,
+          "height": 42
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            50,
+            54,
+            62
+          ]
+        }
+      },
+      {
+        "component_id": "bolt_1",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 263,
+          "y": 112,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 34
+        }
+      },
+      {
+        "component_id": "bolt_2",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 483,
+          "y": 112,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 18
+        }
+      },
+      {
+        "component_id": "bolt_3",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 263,
+          "y": 343,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 14
+        }
+      },
+      {
+        "component_id": "bolt_4",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 483,
+          "y": 343,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 11
+        }
+      },
+      {
+        "component_id": "hose_1",
+        "component_type": "hose",
+        "label": "coolant hose",
+        "bbox": {
+          "x": 221,
+          "y": 408,
+          "width": 213,
+          "height": 46
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            45,
+            48,
+            54
+          ],
+          "curve_dir": 1,
+          "damaged": true,
+          "difficulty": "medium"
+        }
+      },
+      {
+        "component_id": "clamp_1",
+        "component_type": "clamp",
+        "label": "hose clamp",
+        "bbox": {
+          "x": 269,
+          "y": 405,
+          "width": 24,
+          "height": 52
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            195,
+            202,
+            212
+          ]
+        }
+      },
+      {
+        "component_id": "connector_1",
+        "component_type": "connector",
+        "label": "electrical connector",
+        "bbox": {
+          "x": 495,
+          "y": 403,
+          "width": 48,
+          "height": 34
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "housing_color": [
+            55,
+            115,
+            195
+          ],
+          "pins": 4
+        }
+      }
+    ]
+  },
+  "defect_metadata": {
+    "defect_id": "DEF_AUTO_0011_damaged_hose",
+    "defect_category": "visible_damage",
+    "defect_type": "damaged_hose",
+    "component_id": "hose_1",
+    "component_type": "hose",
+    "original_coordinates": {
+      "x": 221,
+      "y": 408,
+      "width": 213,
+      "height": 46
+    },
+    "modified_coordinates": {
+      "x": 221,
+      "y": 408,
+      "width": 213,
+      "height": 46
+    },
+    "bounding_box": {
+      "x": 221,
+      "y": 408,
+      "width": 213,
+      "height": 46
+    },
+    "severity": "medium",
+    "description": "The coolant hose has visible surface damage, tearing, and abrasion.",
+    "visual_evidence": "Irregular split and frayed pale-gray gash along the curved hose wall.",
+    "image_filename": "generated_images/AUTO_0011.png",
+    "random_seed": 5118
+  },
+  "validation_status": "passed",
+  "validation_errors": [],
+  "pair_id": null,
+  "counterfactual_role": null,
+  "normal_task_id": null,
+  "faulty_task_id": null
+}

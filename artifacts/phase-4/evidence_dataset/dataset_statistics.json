@@ -1,0 +1,39 @@
+{
+  "total_tasks": 12,
+  "unique_task_ids": 12,
+  "normal_count": 4,
+  "defective_count": 8,
+  "defect_category_distribution": {
+    "missing_component": 3,
+    "visible_damage": 3,
+    "none": 4,
+    "misplaced_component": 1,
+    "abnormal_appearance": 1
+  },
+  "defect_type_distribution": {
+    "missing_clamp": 2,
+    "cracked_belt": 2,
+    "missing_bolt": 1,
+    "none": 4,
+    "displaced_hose": 1,
+    "corroded_terminal": 1,
+    "damaged_hose": 1
+  },
+  "difficulty_distribution": {
+    "easy": 4,
+    "medium": 7,
+    "hard": 1
+  },
+  "question_category_distribution": {
+    "defect_identification": 4,
+    "defect_presence": 2,
+    "normal_vs_abnormal": 2,
+    "comparative_reasoning": 2,
+    "evidence_explanation": 1,
+    "component_identification": 1
+  },
+  "image_dimensions": [
+    800,
+    600
+  ]
+}

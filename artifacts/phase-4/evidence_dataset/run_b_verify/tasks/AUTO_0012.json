@@ -1,0 +1,339 @@
+{
+  "task_id": "AUTO_0012",
+  "image": "generated_images/AUTO_0012.png",
+  "scene_type": "engine_bay",
+  "defect_present": true,
+  "defect_category": "missing_component",
+  "defect_type": "missing_clamp",
+  "component": "hose clamp",
+  "bounding_box": {
+    "x": 131,
+    "y": 386,
+    "width": 24,
+    "height": 53
+  },
+  "question": "Which engine component appears abnormal, damaged, misplaced, or missing?",
+  "question_category": "component_identification",
+  "difficulty": "medium",
+  "random_seed": 4775,
+  "ground_truth": {
+    "answer": "hose clamp",
+    "accepted_aliases": [
+      "clamp",
+      "hose clamp",
+      "clip",
+      "band clamp"
+    ],
+    "defect_present": true,
+    "defect_category": "missing_component",
+    "defect_type": "missing_clamp",
+    "component": "hose clamp",
+    "location": "lower_left",
+    "bounding_box": {
+      "x": 131,
+      "y": 386,
+      "width": 24,
+      "height": 53
+    },
+    "visual_evidence": "Unclamped rubber hose segment showing a faint compression ring without the metal band clamp."
+  },
+  "scene_metadata": {
+    "scene_id": "AUTO_0012",
+    "random_seed": 4775,
+    "width": 800,
+    "height": 600,
+    "background_style": "workshop_bay",
+    "lighting_mode": "ambient_dim",
+    "lighting_brightness": 0.851,
+    "camera_offset_x": -8,
+    "camera_offset_y": 0,
+    "scale_factor": 1.039,
+    "components": [
+      {
+        "component_id": "engine_block_1",
+        "component_type": "engine_block",
+        "label": "engine block",
+        "bbox": {
+          "x": 132,
+          "y": 135,
+          "width": 296,
+          "height": 233
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            148,
+            152,
+            160
+          ],
+          "cylinders": 4,
+          "layout": "wide_bay_right_battery"
+        }
+      },
+      {
+        "component_id": "battery_1",
+        "component_type": "battery",
+        "label": "battery",
+        "bbox": {
+          "x": 577,
+          "y": 165,
+          "width": 150,
+          "height": 161
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "casing_color": [
+            40,
+            44,
+            52
+          ],
+          "brand_stripe": "amber"
+        }
+      },
+      {
+        "component_id": "battery_terminal_pos",
+        "component_type": "battery_terminal",
+        "label": "positive battery terminal",
+        "bbox": {
+          "x": 597,
+          "y": 183,
+          "width": 29,
+          "height": 29
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "positive",
+          "ring_color": [
+            190,
+            55,
+            55
+          ]
+        }
+      },
+      {
+        "component_id": "battery_terminal_neg",
+        "component_type": "battery_terminal",
+        "label": "negative battery terminal",
+        "bbox": {
+          "x": 678,
+          "y": 183,
+          "width": 29,
+          "height": 29
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "negative",
+          "ring_color": [
+            90,
+            98,
+            110
+          ]
+        }
+      },
+      {
+        "component_id": "belt_1",
+        "component_type": "belt",
+        "label": "drive belt",
+        "bbox": {
+          "x": 437,
+          "y": 160,
+          "width": 114,
+          "height": 187
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            38,
+            40,
+            45
+          ],
+          "ribs": 4
+        }
+      },
+      {
+        "component_id": "cap_1",
+        "component_type": "cap",
+        "label": "filler cap",
+        "bbox": {
+          "x": 261,
+          "y": 163,
+          "width": 43,
+          "height": 43
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            210,
+            165,
+            45
+          ]
+        }
+      },
+      {
+        "component_id": "bolt_1",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 144,
+          "y": 147,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 34
+        }
+      },
+      {
+        "component_id": "bolt_2",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 396,
+          "y": 147,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 15
+        }
+      },
+      {
+        "component_id": "bolt_3",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 144,
+          "y": 336,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 30
+        }
+      },
+      {
+        "component_id": "bolt_4",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 396,
+          "y": 336,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 6
+        }
+      },
+      {
+        "component_id": "hose_1",
+        "component_type": "hose",
+        "label": "coolant hose",
+        "bbox": {
+          "x": 102,
+          "y": 389,
+          "width": 218,
+          "height": 47
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            45,
+            48,
+            54
+          ],
+          "curve_dir": -1
+        }
+      },
+      {
+        "component_id": "clamp_1",
+        "component_type": "clamp",
+        "label": "hose clamp",
+        "bbox": {
+          "x": 131,
+          "y": 386,
+          "width": 24,
+          "height": 53
+        },
+        "normal_state": "intact",
+        "present": false,
+        "attributes": {
+          "color": [
+            195,
+            202,
+            212
+          ],
+          "show_bare_hose": true,
+          "difficulty": "medium"
+        }
+      },
+      {
+        "component_id": "connector_1",
+        "component_type": "connector",
+        "label": "electrical connector",
+        "bbox": {
+          "x": 408,
+          "y": 396,
+          "width": 49,
+          "height": 35
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "housing_color": [
+            65,
+            70,
+            80
+          ],
+          "pins": 4
+        }
+      }
+    ]
+  },
+  "defect_metadata": {
+    "defect_id": "DEF_AUTO_0012_missing_clamp",
+    "defect_category": "missing_component",
+    "defect_type": "missing_clamp",
+    "component_id": "clamp_1",
+    "component_type": "clamp",
+    "original_coordinates": {
+      "x": 131,
+      "y": 386,
+      "width": 24,
+      "height": 53
+    },
+    "modified_coordinates": null,
+    "bounding_box": {
+      "x": 131,
+      "y": 386,
+      "width": 24,
+      "height": 53
+    },
+    "severity": "medium",
+    "description": "The metallic hose clamp is missing from the coolant hose section.",
+    "visual_evidence": "Unclamped rubber hose segment showing a faint compression ring without the metal band clamp.",
+    "image_filename": "generated_images/AUTO_0012.png",
+    "random_seed": 4775
+  },
+  "validation_status": "passed",
+  "validation_errors": [],
+  "pair_id": null,
+  "counterfactual_role": null,
+  "normal_task_id": null,
+  "faulty_task_id": null
+}

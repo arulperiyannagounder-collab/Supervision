@@ -1,0 +1,134 @@
+[
+  {
+    "task_id": "AUTO_0001",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0001.png",
+    "defect_present": true,
+    "defect_category": "missing_component",
+    "defect_type": "missing_clamp",
+    "difficulty": "easy",
+    "question_category": "defect_identification",
+    "random_seed": 5143,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0002",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0002.png",
+    "defect_present": true,
+    "defect_category": "visible_damage",
+    "defect_type": "cracked_belt",
+    "difficulty": "medium",
+    "question_category": "defect_presence",
+    "random_seed": 4908,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0003",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0003.png",
+    "defect_present": true,
+    "defect_category": "missing_component",
+    "defect_type": "missing_bolt",
+    "difficulty": "medium",
+    "question_category": "normal_vs_abnormal",
+    "random_seed": 4483,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0004",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0004.png",
+    "defect_present": false,
+    "defect_category": "none",
+    "defect_type": "none",
+    "difficulty": "hard",
+    "question_category": "normal_vs_abnormal",
+    "random_seed": 4472,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0005",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0005.png",
+    "defect_present": false,
+    "defect_category": "none",
+    "defect_type": "none",
+    "difficulty": "easy",
+    "question_category": "comparative_reasoning",
+    "random_seed": 4815,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0006",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0006.png",
+    "defect_present": false,
+    "defect_category": "none",
+    "defect_type": "none",
+    "difficulty": "medium",
+    "question_category": "comparative_reasoning",
+    "random_seed": 4862,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0007",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0007.png",
+    "defect_present": false,
+    "defect_category": "none",
+    "defect_type": "none",
+    "difficulty": "easy",
+    "question_category": "defect_presence",
+    "random_seed": 4486,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0008",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0008.png",
+    "defect_present": true,
+    "defect_category": "misplaced_component",
+    "defect_type": "displaced_hose",
+    "difficulty": "medium",
+    "question_category": "evidence_explanation",
+    "random_seed": 5263,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0009",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0009.png",
+    "defect_present": true,
+    "defect_category": "visible_damage",
+    "defect_type": "cracked_belt",
+    "difficulty": "easy",
+    "question_category": "defect_identification",
+    "random_seed": 4458,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0010",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0010.png",
+    "defect_present": true,
+    "defect_category": "abnormal_appearance",
+    "defect_type": "corroded_terminal",
+    "difficulty": "medium",
+    "question_category": "defect_identification",
+    "random_seed": 4739,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0011",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0011.png",
+    "defect_present": true,
+    "defect_category": "visible_damage",
+    "defect_type": "damaged_hose",
+    "difficulty": "medium",
+    "question_category": "defect_identification",
+    "random_seed": 5118,
+    "validation_status": "passed"
+  },
+  {
+    "task_id": "AUTO_0012",
+    "image": "artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0012.png",
+    "defect_present": true,
+    "defect_category": "missing_component",
+    "defect_type": "missing_clamp",
+    "difficulty": "medium",
+    "question_category": "component_identification",
+    "random_seed": 4775,
+    "validation_status": "passed"
+  }
+]

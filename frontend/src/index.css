@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    min-height: 100%;
+    background-color: var(--app-canvas);
+    color: var(--app-text);
+    font-family: var(--font-sans);
+  }
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--app-accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Theme tokens keep existing route components visually consistent. */
+:root,
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --app-canvas: #101018;
+  --app-sidebar: #111114;
+  --app-header: #141416;
+  --app-panel: #181818;
+  --app-panel-subtle: #1d1b19;
+  --app-raised: #201c18;
+  --app-border: #30271e;
+  --app-border-strong: #554020;
+  --app-text: #e8e0d0;
+  --app-accent: #d18a2c;
+  --app-accent-strong: #e6a33f;
+  --chart-grid: #382f27;
+  --chart-border: #554020;
+  --chart-text: #aaa294;
+  --chart-tooltip: #201c18;
+  --chart-primary: #d18a2c;
+  --chart-secondary: #b87820;
+  --chart-primary-soft: rgb(209 138 44 / 16%);
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #eee8dc;
+  --color-slate-200: #ded6c8;
+  --color-slate-300: #c4bbac;
+  --color-slate-400: #aaa294;
+  --color-slate-500: #8e887d;
+  --color-slate-600: #746f67;
+  --color-slate-700: #40372e;
+  --color-slate-800: #2a2520;
+  --color-slate-900: #211d19;
+  --color-slate-950: #171513;
+  --color-cyan-200: #f1c783;
+  --color-cyan-300: #e8b665;
+  --color-cyan-400: #e2a442;
+  --color-cyan-500: #d18a2c;
+  --color-cyan-600: #ad6d20;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+  --app-canvas: #f4f7fa;
+  --app-sidebar: #ffffff;
+  --app-header: #ffffff;
+  --app-panel: #ffffff;
+  --app-panel-subtle: #f8fafc;
+  --app-raised: #eef3f8;
+  --app-border: #dce5ef;
+  --app-border-strong: #c8d5e4;
+  --app-text: #172033;
+  --app-accent: #00bd91;
+  --app-accent-strong: #00a980;
+  --chart-grid: #dce5ef;
+  --chart-border: #dce5ef;
+  --chart-text: #617590;
+  --chart-tooltip: #ffffff;
+  --chart-primary: #00bd91;
+  --chart-secondary: #635bff;
+  --chart-primary-soft: rgb(0 189 145 / 12%);
+  --color-slate-50: #172033;
+  --color-slate-100: #172033;
+  --color-slate-200: #26364c;
+  --color-slate-300: #3d536f;
+  --color-slate-400: #617590;
+  --color-slate-500: #74869d;
+  --color-slate-600: #52647b;
+  --color-slate-700: #d3deea;
+  --color-slate-800: #e6edf4;
+  --color-slate-900: #f0f4f8;
+  --color-slate-950: #172033;
+  --color-cyan-200: #008f70;
+  --color-cyan-300: #009d79;
+  --color-cyan-400: #00aa82;
+  --color-cyan-500: #00bd91;
+  --color-cyan-600: #009b76;
+}
+
+.bg-app { background-color: var(--app-canvas); }
+.bg-sidebar { background-color: var(--app-sidebar); }
+.bg-header { background-color: var(--app-header); }
+.bg-panel { background-color: var(--app-panel); }
+.bg-panel-subtle { background-color: var(--app-panel-subtle); }
+.bg-raised { background-color: var(--app-raised); }
+.border-line { border-color: var(--app-border); }
+.border-line-strong { border-color: var(--app-border-strong); }
+.divide-line > :not(:last-child) { border-color: var(--app-border); }
+
+/* Precision engineering texture, softened for light mode. */
+.bg-cockpit-grid {
+  background-color: var(--app-canvas);
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--app-border) 17%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--app-border) 17%, transparent) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+html[data-theme='light'] .bg-cockpit-grid { background-image: none; }
+
+.surface-panel {
+  background-color: var(--app-panel);
+  border: 1px solid var(--app-border);
+  border-radius: 0.8rem;
+  box-shadow: 0 1px 2px rgb(15 23 42 / 5%);
+}
+
+html[data-theme='dark'] .surface-panel { box-shadow: none; }
+
+.surface-elevated {
+  background-color: var(--app-raised);
+  border: 1px solid var(--app-border-strong);
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--app-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--app-border-strong);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--app-accent-strong);
+}
+
+::selection { background: color-mix(in srgb, var(--app-accent) 28%, transparent); }

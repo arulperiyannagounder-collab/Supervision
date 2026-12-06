@@ -1,0 +1,13 @@
+task_id,image,defect_present,defect_category,defect_type,difficulty,question_category,random_seed,validation_status
+AUTO_0001,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0001.png,True,missing_component,missing_clamp,easy,defect_identification,5143,passed
+AUTO_0002,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0002.png,True,visible_damage,cracked_belt,medium,defect_presence,4908,passed
+AUTO_0003,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0003.png,True,missing_component,missing_bolt,medium,normal_vs_abnormal,4483,passed
+AUTO_0004,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0004.png,False,none,none,hard,normal_vs_abnormal,4472,passed
+AUTO_0005,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0005.png,False,none,none,easy,comparative_reasoning,4815,passed
+AUTO_0006,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0006.png,False,none,none,medium,comparative_reasoning,4862,passed
+AUTO_0007,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0007.png,False,none,none,easy,defect_presence,4486,passed
+AUTO_0008,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0008.png,True,misplaced_component,displaced_hose,medium,evidence_explanation,5263,passed
+AUTO_0009,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0009.png,True,visible_damage,cracked_belt,easy,defect_identification,4458,passed
+AUTO_0010,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0010.png,True,abnormal_appearance,corroded_terminal,medium,defect_identification,4739,passed
+AUTO_0011,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0011.png,True,visible_damage,damaged_hose,medium,defect_identification,5118,passed
+AUTO_0012,artifacts/phase-4/evidence_dataset/run_a/generated_images/AUTO_0012.png,True,missing_component,missing_clamp,medium,component_identification,4775,passed

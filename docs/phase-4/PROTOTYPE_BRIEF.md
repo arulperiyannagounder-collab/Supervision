@@ -1,0 +1,5 @@
+AutoSight AI ("See the Fault. Verify the Intelligence.") is an automotive visual fault-detection and VLM benchmarking platform for Challenge 02: Visual Task Factory.
+
+Vision-language models often miss subtle mechanical faults or rely on unverified datasets. AutoSight AI solves this with a deterministic Synthetic Visual Task Factory: it renders varied engine-bay scenes, injects 9 controlled defects (missing bolts/caps/clamps, displaced hoses/connectors, cracked belts, damaged hoses, oil stains, corroded terminals) plus normal controls, generates 7 question categories, and derives independent ground truth strictly from metadata without AI involvement.
+
+A 6-point validator verifies every challenge before evaluating NVIDIA vision models on detection, classification, component ID, and IoU localization. A companion Automotive Visual Inspection Assistant applies the same gateway to real engine photos with preliminary-observation disclaimers.

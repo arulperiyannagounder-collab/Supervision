@@ -1,0 +1,353 @@
+{
+  "task_id": "AUTO_0008",
+  "image": "generated_images/AUTO_0008.png",
+  "scene_type": "engine_bay",
+  "defect_present": true,
+  "defect_category": "misplaced_component",
+  "defect_type": "displaced_hose",
+  "component": "coolant hose",
+  "bounding_box": {
+    "x": 119,
+    "y": 419,
+    "width": 214,
+    "height": 47
+  },
+  "question": "What visual evidence in the engine bay supports whether a defect is present or absent?",
+  "question_category": "evidence_explanation",
+  "difficulty": "medium",
+  "random_seed": 5263,
+  "ground_truth": {
+    "answer": "Hose body is shifted out of alignment with the hose clamp and mounting path.",
+    "accepted_aliases": [
+      "displaced hose",
+      "displaced_hose",
+      "misplaced component",
+      "hose",
+      "coolant hose",
+      "radiator hose",
+      "pipe",
+      "tube"
+    ],
+    "defect_present": true,
+    "defect_category": "misplaced_component",
+    "defect_type": "displaced_hose",
+    "component": "coolant hose",
+    "location": "lower_left",
+    "bounding_box": {
+      "x": 119,
+      "y": 419,
+      "width": 214,
+      "height": 47
+    },
+    "visual_evidence": "Hose body is shifted out of alignment with the hose clamp and mounting path."
+  },
+  "scene_metadata": {
+    "scene_id": "AUTO_0008",
+    "random_seed": 5263,
+    "width": 800,
+    "height": 600,
+    "background_style": "workshop_bay",
+    "lighting_mode": "ambient_dim",
+    "lighting_brightness": 0.809,
+    "camera_offset_x": -13,
+    "camera_offset_y": -2,
+    "scale_factor": 1.022,
+    "components": [
+      {
+        "component_id": "engine_block_1",
+        "component_type": "engine_block",
+        "label": "engine block",
+        "bbox": {
+          "x": 127,
+          "y": 133,
+          "width": 291,
+          "height": 229
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            135,
+            142,
+            152
+          ],
+          "cylinders": 4,
+          "layout": "wide_bay_right_battery"
+        }
+      },
+      {
+        "component_id": "battery_1",
+        "component_type": "battery",
+        "label": "battery",
+        "bbox": {
+          "x": 572,
+          "y": 163,
+          "width": 148,
+          "height": 158
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "casing_color": [
+            32,
+            36,
+            42
+          ],
+          "brand_stripe": "blue"
+        }
+      },
+      {
+        "component_id": "battery_terminal_pos",
+        "component_type": "battery_terminal",
+        "label": "positive battery terminal",
+        "bbox": {
+          "x": 592,
+          "y": 181,
+          "width": 28,
+          "height": 28
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "positive",
+          "ring_color": [
+            190,
+            55,
+            55
+          ]
+        }
+      },
+      {
+        "component_id": "battery_terminal_neg",
+        "component_type": "battery_terminal",
+        "label": "negative battery terminal",
+        "bbox": {
+          "x": 672,
+          "y": 181,
+          "width": 28,
+          "height": 28
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "negative",
+          "ring_color": [
+            90,
+            98,
+            110
+          ]
+        }
+      },
+      {
+        "component_id": "belt_1",
+        "component_type": "belt",
+        "label": "drive belt",
+        "bbox": {
+          "x": 432,
+          "y": 158,
+          "width": 112,
+          "height": 183
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            38,
+            40,
+            45
+          ],
+          "ribs": 4
+        }
+      },
+      {
+        "component_id": "cap_1",
+        "component_type": "cap",
+        "label": "filler cap",
+        "bbox": {
+          "x": 268,
+          "y": 179,
+          "width": 42,
+          "height": 42
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            185,
+            60,
+            50
+          ]
+        }
+      },
+      {
+        "component_id": "bolt_1",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 139,
+          "y": 145,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 10
+        }
+      },
+      {
+        "component_id": "bolt_2",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 386,
+          "y": 145,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 39
+        }
+      },
+      {
+        "component_id": "bolt_3",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 139,
+          "y": 330,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 19
+        }
+      },
+      {
+        "component_id": "bolt_4",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 386,
+          "y": 330,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 44
+        }
+      },
+      {
+        "component_id": "hose_1",
+        "component_type": "hose",
+        "label": "coolant hose",
+        "bbox": {
+          "x": 119,
+          "y": 419,
+          "width": 214,
+          "height": 47
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            45,
+            48,
+            54
+          ],
+          "curve_dir": 1,
+          "displaced": true,
+          "original_bbox": {
+            "x": 97,
+            "y": 391,
+            "width": 214,
+            "height": 47
+          }
+        }
+      },
+      {
+        "component_id": "clamp_1",
+        "component_type": "clamp",
+        "label": "hose clamp",
+        "bbox": {
+          "x": 138,
+          "y": 388,
+          "width": 24,
+          "height": 53
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            195,
+            202,
+            212
+          ]
+        }
+      },
+      {
+        "component_id": "connector_1",
+        "component_type": "connector",
+        "label": "electrical connector",
+        "bbox": {
+          "x": 398,
+          "y": 390,
+          "width": 49,
+          "height": 34
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "housing_color": [
+            65,
+            70,
+            80
+          ],
+          "pins": 4
+        }
+      }
+    ]
+  },
+  "defect_metadata": {
+    "defect_id": "DEF_AUTO_0008_displaced_hose",
+    "defect_category": "misplaced_component",
+    "defect_type": "displaced_hose",
+    "component_id": "hose_1",
+    "component_type": "hose",
+    "original_coordinates": {
+      "x": 97,
+      "y": 391,
+      "width": 214,
+      "height": 47
+    },
+    "modified_coordinates": {
+      "x": 119,
+      "y": 419,
+      "width": 214,
+      "height": 47
+    },
+    "bounding_box": {
+      "x": 119,
+      "y": 419,
+      "width": 214,
+      "height": 47
+    },
+    "severity": "medium",
+    "description": "The coolant hose is displaced from its expected alignment and detached from the clamp.",
+    "visual_evidence": "Hose body is shifted out of alignment with the hose clamp and mounting path.",
+    "image_filename": "generated_images/AUTO_0008.png",
+    "random_seed": 5263
+  },
+  "validation_status": "passed",
+  "validation_errors": [],
+  "pair_id": null,
+  "counterfactual_role": null,
+  "normal_task_id": null,
+  "faulty_task_id": null
+}

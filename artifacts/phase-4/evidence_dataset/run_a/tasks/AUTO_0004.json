@@ -1,0 +1,303 @@
+{
+  "task_id": "AUTO_0004",
+  "image": "generated_images/AUTO_0004.png",
+  "scene_type": "engine_bay",
+  "defect_present": false,
+  "defect_category": "none",
+  "defect_type": "none",
+  "component": "none",
+  "bounding_box": null,
+  "question": "Is the battery terminal visually normal or corroded?",
+  "question_category": "normal_vs_abnormal",
+  "difficulty": "hard",
+  "random_seed": 4472,
+  "ground_truth": {
+    "answer": "normal",
+    "accepted_aliases": [
+      "normal",
+      "intact",
+      "no corrosion",
+      "healthy"
+    ],
+    "defect_present": false,
+    "defect_category": "none",
+    "defect_type": "none",
+    "component": "none",
+    "location": "none",
+    "bounding_box": null,
+    "visual_evidence": "All visible components appear intact and properly positioned."
+  },
+  "scene_metadata": {
+    "scene_id": "AUTO_0004",
+    "random_seed": 4472,
+    "width": 800,
+    "height": 600,
+    "background_style": "metallic_frame",
+    "lighting_mode": "overhead_cool",
+    "lighting_brightness": 0.962,
+    "camera_offset_x": -14,
+    "camera_offset_y": -1,
+    "scale_factor": 1.015,
+    "components": [
+      {
+        "component_id": "engine_block_1",
+        "component_type": "engine_block",
+        "label": "engine block",
+        "bbox": {
+          "x": 246,
+          "y": 139,
+          "width": 284,
+          "height": 233
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            118,
+            125,
+            136
+          ],
+          "cylinders": 4,
+          "layout": "transverse_front"
+        }
+      },
+      {
+        "component_id": "battery_1",
+        "component_type": "battery",
+        "label": "battery",
+        "bbox": {
+          "x": 41,
+          "y": 159,
+          "width": 147,
+          "height": 157
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "casing_color": [
+            32,
+            36,
+            42
+          ],
+          "brand_stripe": "amber"
+        }
+      },
+      {
+        "component_id": "battery_terminal_pos",
+        "component_type": "battery_terminal",
+        "label": "positive battery terminal",
+        "bbox": {
+          "x": 61,
+          "y": 177,
+          "width": 28,
+          "height": 28
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "positive",
+          "ring_color": [
+            190,
+            55,
+            55
+          ]
+        }
+      },
+      {
+        "component_id": "battery_terminal_neg",
+        "component_type": "battery_terminal",
+        "label": "negative battery terminal",
+        "bbox": {
+          "x": 140,
+          "y": 177,
+          "width": 28,
+          "height": 28
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "polarity": "negative",
+          "ring_color": [
+            90,
+            98,
+            110
+          ]
+        }
+      },
+      {
+        "component_id": "belt_1",
+        "component_type": "belt",
+        "label": "drive belt",
+        "bbox": {
+          "x": 548,
+          "y": 164,
+          "width": 116,
+          "height": 187
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            38,
+            40,
+            45
+          ],
+          "ribs": 4
+        }
+      },
+      {
+        "component_id": "cap_1",
+        "component_type": "cap",
+        "label": "filler cap",
+        "bbox": {
+          "x": 330,
+          "y": 171,
+          "width": 42,
+          "height": 42
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            210,
+            165,
+            45
+          ]
+        }
+      },
+      {
+        "component_id": "bolt_1",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 258,
+          "y": 151,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 47
+        }
+      },
+      {
+        "component_id": "bolt_2",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 498,
+          "y": 151,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 52
+        }
+      },
+      {
+        "component_id": "bolt_3",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 258,
+          "y": 340,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 13
+        }
+      },
+      {
+        "component_id": "bolt_4",
+        "component_type": "bolt",
+        "label": "mounting bolt",
+        "bbox": {
+          "x": 498,
+          "y": 340,
+          "width": 20,
+          "height": 20
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "rotation_deg": 36
+        }
+      },
+      {
+        "component_id": "hose_1",
+        "component_type": "hose",
+        "label": "coolant hose",
+        "bbox": {
+          "x": 216,
+          "y": 392,
+          "width": 213,
+          "height": 46
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            45,
+            48,
+            54
+          ],
+          "curve_dir": -1
+        }
+      },
+      {
+        "component_id": "clamp_1",
+        "component_type": "clamp",
+        "label": "hose clamp",
+        "bbox": {
+          "x": 242,
+          "y": 389,
+          "width": 24,
+          "height": 52
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "color": [
+            195,
+            202,
+            212
+          ]
+        }
+      },
+      {
+        "component_id": "connector_1",
+        "component_type": "connector",
+        "label": "electrical connector",
+        "bbox": {
+          "x": 510,
+          "y": 400,
+          "width": 48,
+          "height": 34
+        },
+        "normal_state": "intact",
+        "present": true,
+        "attributes": {
+          "housing_color": [
+            65,
+            70,
+            80
+          ],
+          "pins": 4
+        }
+      }
+    ]
+  },
+  "defect_metadata": null,
+  "validation_status": "passed",
+  "validation_errors": [],
+  "pair_id": null,
+  "counterfactual_role": null,
+  "normal_task_id": null,
+  "faulty_task_id": null
+}
