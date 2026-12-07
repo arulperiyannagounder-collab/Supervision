@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import io
 import json
+import os
 import re
 import tempfile
 from pathlib import Path
@@ -88,16 +89,19 @@ def create_app() -> FastAPI:
         version="2.0.0",
     )
 
+    env_origins = [o.strip() for o in os.getenv("CORS_ORIGINS", "").split(",") if o.strip()]
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=[
+        allow_origins=env_origins
+        or [
             "http://localhost:5173",
             "http://127.0.0.1:5173",
             "http://localhost:4173",
             "http://127.0.0.1:4173",
             "http://localhost:3000",
         ],
-        allow_credentials=True,
+        allow_origin_regex=r"^https://.*$|^http://(localhost|127\.0\.0\.1)(:\d+)?$",
+        allow_credentials=False,
         allow_methods=["*"],
         allow_headers=["*"],
     )
@@ -396,6 +400,21 @@ def create_app() -> FastAPI:
             raise HTTPException(status_code=404, detail="Benchmark export file not found.")
         media_type = "application/json" if target.suffix.lower() == ".json" else "text/csv"
         return FileResponse(path=str(target), filename=safe_name, media_type=media_type)
+
+    dist_dir = settings.project_root / "frontend" / "dist"
+    if dist_dir.exists() and (dist_dir / "index.html").exists():
+        assets_dir = dist_dir / "assets"
+        if assets_dir.exists():
+            app.mount("/assets", StaticFiles(directory=str(assets_dir)), name="frontend_assets")
+
+        @app.get("/{full_path:path}")
+        def serve_spa(full_path: str) -> FileResponse:
+            if full_path.startswith(("api/", "media/")):
+                raise HTTPException(status_code=404, detail="Not found.")
+            candidate = dist_dir / full_path
+            if full_path and candidate.exists() and candidate.is_file():
+                return FileResponse(path=str(candidate))
+            return FileResponse(path=str(dist_dir / "index.html"))
 
     return app
 
