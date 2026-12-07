@@ -59,7 +59,7 @@ export function OverviewPage({ health, onRefreshHealth }: OverviewPageProps) {
           </div>
 
           <h1 className="text-3xl font-semibold tracking-tight text-slate-50 sm:text-4xl">
-            AutoSight AI
+            SuperVision
           </h1>
           <p className="mt-1 font-mono text-xs tracking-[0.18em] text-cyan-400 uppercase">
             See the Fault. Verify the Intelligence.

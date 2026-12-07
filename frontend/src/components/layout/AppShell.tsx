@@ -115,7 +115,7 @@ export function AppShell({
               </div>
               <div className="leading-tight">
                 <div className="text-xs font-semibold tracking-wider uppercase text-slate-100">
-                  AutoSight AI
+                  SuperVision
                 </div>
                 <div className="font-mono text-[10px] text-slate-500">VTF v2.0</div>
               </div>
@@ -174,7 +174,7 @@ export function AppShell({
             >
               <div className="flex h-14 items-center justify-between border-b border-line px-4">
                 <span className="text-xs font-semibold tracking-wider uppercase text-slate-100">
-                  AutoSight AI
+                  SuperVision
                 </span>
                 <button
                   type="button"
